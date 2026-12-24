@@ -10,6 +10,14 @@
 
 A one-page A4 resume for game developers and Unity programmers with up to a few years of experience in Canada. A two-column grid of shipped titles comes first (platform, role and downloads on a second line), followed by experience, education and a short tools list. Rounded geometric headings with a friendly sans body in mulberry, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for game developers and Unity programmers with up to a few years of experience in Canada.
+
+## Keywords
+
+Spawn resume template, Spawn resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
